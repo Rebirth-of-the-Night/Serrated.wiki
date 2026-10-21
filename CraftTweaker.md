@@ -32,7 +32,7 @@ Finalize your recipe with either `addToSaw` or `addToStonecutter`:
 ```
 
 ## Examples
-Simple recipe for the default configuration, allows to craft stone bricks into 1 stairs, 2 slabs, or 1 chiseled stone bricks.
+Simple recipe for the default configuration, turns stone bricks into stairs, slabs, and chiseled stone bricks.
 ```
 import mods.serrated.CuttingSawOutputBuilder;
 import mods.serrated.CuttingSawRecipeBuilder;

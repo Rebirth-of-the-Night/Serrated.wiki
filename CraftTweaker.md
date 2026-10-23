@@ -1,4 +1,5 @@
-For the full API, go [here](https://github.com/Rebirth-of-the-Night/Serrated/blob/1.12.2/crafttweaker.txt)
+Full API available [here](https://github.com/Rebirth-of-the-Night/Serrated/blob/1.12.2/crafttweaker.txt)
+
 Start by importing the mod into your script:
 ```
 import mods.serrated.CuttingSawRecipeBuilder;
